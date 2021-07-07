@@ -27,11 +27,17 @@ Comandos Administrativos:
 - Invsee: Você pode abrir o inventário de outras pessoas. (Exemplo: /invsee SOekd).
 - Ping: Manda uma mensagem com o seu ping.
 - Teleport: Tem todas formas de se teleportar.
-Exemplos: /teleport 10 20 30 (Vai teleportar até uma coordenada).
+Exemplos: 
+
+/teleport 10 20 30 (Vai teleportar até uma coordenada).
+
 /teleport SOekd (Vai teleportar até o player)
+
 /teleport SOekd 10 20 30 (Vai teleportar o player até uma coordenada).
 - TpAll: Vai teleportar todos jogadores do servidor até você ou uma determinada pessoa.
 Exemplos: 
+
 /tpall (Vai teleportar todos jogadores até você).
+
 /tpall SOekd (Vai teleportar todos jogadores até o SOekd).
 
