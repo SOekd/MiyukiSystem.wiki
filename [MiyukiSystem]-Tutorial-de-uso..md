@@ -14,7 +14,7 @@ Bem-vindo ao tutorial de uso do MiyukiSystem.
 
 # F.A.Q
 
-* Como faço para mudar algo sobre um comando?
+* **Como faço para mudar algo sobre um comando?**
 R: Vá até a pasta MiyukiSystem e abra a commands.yml.
 
 * Como vejo as permissões e os comandos?
