@@ -4,6 +4,7 @@ Bem-vindo ao tutorial de uso do MiyukiSystem.
 
 * A versão do seu servidor tem que estar entre 1.8.8 - 1.17.1.
 * Você deve ter instalado em seu servidor o plugin [Vault]("https://dev.bukkit.org/projects/vault/files/latest").
+* Você deve ter instalado em seu servidor um plugin de economia.
 
 ## Primeiros passos:
 
