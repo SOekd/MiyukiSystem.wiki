@@ -12,7 +12,7 @@ Bem-vindo ao tutorial de uso do MiyukiSystem.
 * Inicie seu servidor.
 * Entre na pasta MiyukiSystem e configure de acordo com seu gosto.
 
-# F.A.Q
+## F.A.Q
 
 * Como faço para mudar algo sobre um comando?
 R: Vá até a pasta MiyukiSystem e abra a commands.yml.
