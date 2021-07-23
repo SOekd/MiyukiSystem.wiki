@@ -12,12 +12,13 @@ Bem-vindo ao tutorial de uso do MiyukiSystem.
 * Coloque na pasta plugins do seu server.
 * Inicie seu servidor.
 * Entre na pasta MiyukiSystem e configure de acordo com seu gosto.
+* Para as configurações surgirem efeito, digite o comando /miyukisystem reload ou reinicie o seu servidor.
 
 # Perguntas Frequentes.
 
 * **Como faço para mudar algo sobre um comando?**
 
-  R: Vá até a pasta MiyukiSystem e abra a commands.yml.
+  R: Vá até a pasta MiyukiSystem e abra a commands.yml. Lá tem todas opções e todos comandos.
 
 * **Como vejo as permissões e os comandos?**
 
@@ -25,4 +26,4 @@ Bem-vindo ao tutorial de uso do MiyukiSystem.
 
 * **Como vejo os bloqueadores e desativo/ativo eles?**
 
-  R: Você pode ver o funcionamento na nossa wiki e desativar/ativar na config.yml da pasta MiyukiSystem.
+  R: Você pode ver o funcionamento de cada um deles na nossa wiki(link) e desativar/ativar na config.yml da pasta MiyukiSystem.
